@@ -74,6 +74,7 @@ sort: by_weight
 败	bai	1469
 拜	bai	2033
 摆	bai	2364
+摆烂	bai lan	20
 百	bai	4588
 白	bai	15236
 斒	ban	0
@@ -2978,6 +2979,7 @@ sort: by_weight
 洞	dong	2922
 东	dong	8696
 懂	dong	8960
+懂王	dong wang	20
 动	dong	9465
 錖	du	0
 韇	du	0
@@ -24083,6 +24085,7 @@ sort: by_weight
 分蘖	fen nie	10
 粉皮	fen pi	10
 分片	fen pian	10
+分屏	fen ping	20
 分瓶	fen ping
 纷起	fen qi	10
 粉墙	fen qiang	10
@@ -24369,6 +24372,7 @@ sort: by_weight
 附逆	fu ni	10
 拂逆	fu ni	10
 俯拍	fu pai	10
+复盘	fu pan	20
 浮皮	fu pi	10
 浮漂	fu piao	10
 负气	fu qi	10
@@ -40446,6 +40450,7 @@ sort: by_weight
 生父	sheng fu	30
 声光	sheng guang
 圣豪	sheng hao
+圣何塞	sheng he sai	20
 生火	sheng huo	10
 胜机	sheng ji	10
 胜绩	sheng ji	10
@@ -42641,7 +42646,7 @@ sort: by_weight
 透雨	tou yu	10
 偷越	tou yue	10
 投在	tou zai	10
-透传	tou zhuan	20
+透传	tou chuan	20
 骰子	tou zi	10
 凸凹	tu ao	10
 凸版	tu ban	10
@@ -50139,6 +50144,7 @@ sort: by_weight
 好运	hao yun	1165
 好呀	hao ya	1168
 好样	hao yang	308
+薅羊毛	hao yang mao	20
 好耶	hao ye	144
 好意	hao yi	361
 耗油	hao you	128
@@ -51921,6 +51927,7 @@ sort: by_weight
 价为	jia wei	106
 加为	jia wei	139
 价位	jia wei	2580
+家委会	jia wei hui	225
 加我	jia wo	966
 家务	jia wu	578
 减半	jian ban	261
@@ -82503,6 +82510,7 @@ sort: by_weight
 计数器	ji shu qi	345
 技术性	ji shu xing	432
 技术员	ji shu yuan	352
+技术栈	ji shu zhan	20
 机子上	ji zi shang	112
 寄存器	ji cun qi	466
 急匆匆	ji cong cong	171
